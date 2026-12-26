@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+# 整理出来的结果文件不进仓库
+*_整理后.csv
+*_整理后.xlsx
